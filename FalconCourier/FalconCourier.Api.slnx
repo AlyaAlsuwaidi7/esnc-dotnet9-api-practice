@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FalconCourier.Api/FalconCourier.Api.csproj" />
+  <Project Path="FalconCourier.Tests/FalconCourier.Tests.csproj" />
+</Solution>

@@ -1,0 +1,10 @@
+Falcon Courier Endpoints
+------------------------------
+GET /api/parcels - Returns all parcels with their zone
+GET /api/parcels/{id} - Returns one parcel by ID
+POST /api/parcels - Adds a new parcel, 409 error is returned if tracking code already exists
+PUT /api/parcels/{id} - Updates parcel by ID
+DELETE /api/parcels/{id} - Deletes parcel by ID, 409 error is returned if parcel is out on a pending delivery
+GET /api/customers/search - Searches for customers by name and must match part of full name or e-mail
+POST /api/deliveries/{id}/deliver - Records that a parcel has arrived
+GET /api/deliveries/late - Returns the pending deliveries that are past their promised day
