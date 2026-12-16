@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../CampusCafe.Tests/CampusCafe.Tests.csproj" />
+  <Project Path="CampusCafe.Api.csproj" />
+</Solution>

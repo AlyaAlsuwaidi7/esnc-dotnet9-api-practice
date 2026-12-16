@@ -1,0 +1,6 @@
+@BelleCroissant_HostAddress = http://localhost:5056
+
+GET {{BelleCroissant_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

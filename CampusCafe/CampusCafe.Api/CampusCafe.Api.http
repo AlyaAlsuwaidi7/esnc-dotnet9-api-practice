@@ -1,0 +1,6 @@
+@CampusCafe.Api_HostAddress = http://localhost:5031
+
+GET {{CampusCafe.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

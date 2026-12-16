@@ -1,0 +1,10 @@
+Al Noor School Library - endpoints built
+--------------------------------------------
+GET /api/books - all books, ?category=Science filters by category
+GET /api/books/{id} - one book with its category name
+POST /api/books - adds a book, 409 if ISBN already exists
+PUT /api/books/{id} - updates book, changes title, author and category
+DELETE /api/books/{id} - deletes book, 409 if it's on open loan
+GET /api/members/search - searches members, ?name= searches full name and email
+POST /api/loans/{id}/return - records a return and works out the late fee
+GET /api/loans/overdue - ?asOf=2026-11-01 lists the open loans past their due date

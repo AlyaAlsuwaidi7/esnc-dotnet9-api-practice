@@ -1,0 +1,10 @@
+Campus Cafe - endpoints built
+--------------------------------------------
+GET /api/products - all products, ?category=Snacks filters by category
+GET /api/products/{id} - one product with its category name
+POST /api/products - adds a product, 409 if name already exists
+PUT /api/products/{id} - updates product, changes name, price, category, and availability
+DELETE /api/products/{id} - deletes product, 409 if product appears in any order
+GET /api/students/search - searches students, ?name= searches part of full name or part of card number
+POST /api/orders - records creates a new order
+POST /api/orders/{id}/cancel - cancels an order

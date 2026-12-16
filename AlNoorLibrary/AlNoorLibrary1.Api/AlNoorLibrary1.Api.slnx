@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../AlNoorLibrary1.Tests/AlNoorLibrary1.Tests.csproj" Id="e736f29c-3cc0-4e02-84fe-08ca218f578e" />
+  <Project Path="AlNoorLibrary1.Api.csproj" />
+</Solution>
