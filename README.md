@@ -16,19 +16,19 @@ RESTful Web APIs, SQL Server database integrations, automated xUnit test suites,
 **Folders Included**
 
 
-Folder	          Scope	                    Highlights
+Folder	          | Scope	                    | Highlights
 
 
-FalconCourier/    API & unit testing	      8 REST endpoints, DeliveryChargeCalculator, xUnit tests, and Module C console apps (C1_VanLoad, C2_TrackingCode, C3_DistanceReport)
+FalconCourier/    | API & unit testing	      | 8 REST endpoints, DeliveryChargeCalculator, xUnit tests, and Module C console apps (C1_VanLoad, C2_TrackingCode, C3_DistanceReport)
 
 
-CampusCafe/       API & unit testing	      8 REST endpoints, explicit [Key] primary-key mapping on CafeOrder, OrderTotalCalculator, and xUnit tests
+CampusCafe/       | API & unit testing	      | 8 REST endpoints, explicit [Key] primary-key mapping on CafeOrder, OrderTotalCalculator, and xUnit tests
 
 
-AlNoorLibrary/    API & unit testing	      8 REST endpoints, LateFeeCalculator, xUnit tests, and Postman verification
+AlNoorLibrary/    | API & unit testing	      | 8 REST endpoints, LateFeeCalculator, xUnit tests, and Postman verification
 
 
-BelleCroissant/   Multi-controller backend	Products, Customers, and Orders CRUD controllers plus custom GET /api/orders/dates range documentation
+BelleCroissant/   | Multi-controller backend	| Products, Customers, and Orders CRUD controllers plus custom GET /api/orders/dates range documentation
 
 
-CityCatalog/      Foundational SQL CRUD	    Custom SQL schema and CRUD endpoints tested via Swagger/Postman
+CityCatalog/      | Foundational SQL CRUD	    | Custom SQL schema and CRUD endpoints tested via Swagger/Postman
